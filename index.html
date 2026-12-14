@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FRIZVA | Comida real para todos los días</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --bg-crema: #f5efe6;
+      --card-bg: #fbf8f3;
+      --verde: #667c4c;
+      --verde-oscuro: #53663d;
+      --terracota: #d26c44;
+      --terracota-oscuro: #b85a35;
+      --texto: #3c3a36;
+      --texto-suave: #69655e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: var(--bg-crema);
+      color: var(--texto);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+
+    .container {
+      background-color: var(--card-bg);
+      max-width: 480px;
+      width: 100%;
+      border-radius: 24px;
+      padding: 40px 28px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(60, 58, 54, 0.07);
+      border: 1px solid rgba(102, 124, 76, 0.15);
+    }
+
+    .logo {
+      max-width: 240px;
+      width: 100%;
+      height: auto;
+      margin: 0 auto 20px;
+      display: block;
+      border-radius: 12px;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(102, 124, 76, 0.12);
+      color: var(--verde);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 1.55rem;
+      color: var(--verde);
+      margin-bottom: 12px;
+      line-height: 1.25;
+    }
+
+    p.descripcion {
+      font-size: 1rem;
+      color: var(--texto-suave);
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+
+    .feature-item {
+      background-color: var(--bg-crema);
+      color: var(--texto);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 12px;
+    }
+
+    .botones {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      padding: 15px 20px;
+      border-radius: 14px;
+      transition: transform 0.15s ease, background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--verde);
+      color: #ffffff;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--verde-oscuro);
+    }
+
+    .btn-correo {
+      background-color: transparent;
+      color: var(--terracota);
+      border: 2px solid var(--terracota);
+    }
+
+    .btn-correo:hover {
+      background-color: var(--terracota);
+      color: #ffffff;
+    }
+
+    .redes {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(102, 124, 76, 0.15);
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-red {
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--verde);
+      background-color: rgba(102, 124, 76, 0.1);
+      padding: 8px 16px;
+      border-radius: 999px;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-red:hover {
+      background-color: var(--verde);
+      color: #ffffff;
+    }
+
+    footer {
+      margin-top: 26px;
+      font-size: 0.8rem;
+      color: var(--texto-suave);
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <!-- Recordá guardar la imagen de tu logo como logo.png en la misma carpeta -->
+    <img src="logo.png" alt="FRIZVA - Comida real para todos los días" class="logo" />
+
+    <span class="badge">Saludable • Práctica • Congelada</span>
+
+    <h1>Comida real lista en minutos</h1>
+
+    <p class="descripcion">
+      Preparamos platos caseros, nutritivos y sin conservantes para que tengas en tu freezer y disfrutes todos los días sin perder tiempo cocinando.
+    </p>
+
+    <div class="features">
+      <span class="feature-item">🥗 Ingredientes reales</span>
+      <span class="feature-item">❄️ Directo al freezer</span>
+      <span class="feature-item">⏱️ Lista al instante</span>
+    </div>
+
+    <div class="botones">
+      <a 
+        href="https://wa.me" 
+        target="_blank" 
+        rel="noopener noreferrer" 
+        class="btn btn-whatsapp"
+      >
+        💬 Escribinos por WhatsApp
+      </a>
+
+      <a 
+        href="https://mailto:frizvacongelados@gmail.com" 
+        class="btn btn-correo"
+      >
+      
+        ✉️ Envianos un correo
+      </a>
+    </div>
+
+    <!-- =================================================================
+         CUANDO CREES TUS REDES:
+         Borrá las líneas que dicen "BORRAR ESTA LÍNEA" de arriba y abajo,
+         y reemplazá el enlace por el usuario real de FRIVA.
+    ================================================================== -->
+    
+    <!-- BORRAR ESTA LÍNEA PARA ACTIVAR LAS REDES
+    <div class="redes">
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-red">
+        📸 Instagram
+      </a>
+      <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="btn-red">
+        🎵 TikTok
+      </a>
+    </div>
+    BORRAR ESTA LÍNEA PARA ACTIVAR LAS REDES -->
+
+    <footer>
+      © 2026 FRIZVA — Comida real para todos los días
+    </footer>
+  </main>
+
+</body>
+</html>
